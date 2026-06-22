@@ -1,0 +1,28 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "claude-sonnet-4.6",
+  "autoupdate": false,
+  "provider": {
+    "BotHub": {
+      "options": {
+        "baseURL": "https://bothub.chat/api/v2/openai/v1"
+      },
+      "models": {
+        "claude-sonnet-4.6": {
+          "name": "Sonnet 4.6",
+        }
+        "deepseek-v4-pro": {
+          "name": "DeepSeek v4 Pro"
+        },
+        "deepseek-v4-flash": {
+          "name": "DeepSeek v4 Flash"
+        }
+      }
+    }
+  },
+  "agent": {
+    "explore": {
+      "model": "BotHub/deepseek-v4-flash"
+    }
+  }
+}
