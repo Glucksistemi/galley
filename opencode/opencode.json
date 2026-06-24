@@ -10,7 +10,7 @@
       "models": {
         "claude-sonnet-4.6": {
           "name": "Sonnet 4.6",
-        }
+        },
         "deepseek-v4-pro": {
           "name": "DeepSeek v4 Pro"
         },
